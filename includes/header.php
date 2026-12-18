@@ -1,5 +1,5 @@
 <?php
-require __DIR__.'/config.php';
+require_once __DIR__.'/config.php';
 $url=$domain.$path;
 $logo='<a href="/" class="logo"><i class="brand-icon"><img src="/images/logo.png" alt=""></i><span>J Guillen<small>Painting &amp; Remodeling</small></span></a>';
 $cta='<a class="btn" href="/contact/">Request an estimate <span>↗</span></a>';
@@ -21,7 +21,7 @@ if(in_array($path,['/painting/','/remodeling/'])) $graph[]=['@type'=>'Service','
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/images/mark.svg"><link rel="stylesheet" href="/css/style.css">
 <script type="application/ld+json"><?=json_encode(['@context'=>'https://schema.org','@graph'=>$graph],JSON_UNESCAPED_SLASHES|JSON_HEX_TAG)?></script>
-<script defer src="/js/site.js"></script></head>
+<script defer src="/js/site.js?v=estimate2"></script></head>
 <body>
 <header><div class="wrap row">
 <?=$logo?>

@@ -45,9 +45,3 @@ if(modal){
         if(e.key==='ArrowLeft')show(current-1);
     };
 }
-const form=document.querySelector('form');
-if(form)form.onsubmit=e=>{
-    e.preventDefault();
-    const body=Array.from(new FormData(form),([k,v])=>k+': '+v).join('\n\n');
-    location.href=form.action+'?subject=Project%20estimate&body='+encodeURIComponent(body);
-};
